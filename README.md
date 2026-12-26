@@ -1580,6 +1580,55 @@ And everyone else who sent a pull request:
 
 And thanks to everyone who reports problems and shares ideas in the [issues](https://github.com/InukaAsith/TwinDesk/issues).
 
+## Project structure
+
+<!-- readme-monitor:start:project-structure hash=d352b979d4d4 -->
+Top-level layout of the default branch:
+
+```text
+.github/
+android/
+android-tv/
+docs/
+fastlane/
+ios/
+ios-control/
+ios-signer/
+licenses/
+linux/
+linux-helper/
+mac/
+mac-helper/
+native/
+nix/
+packaging/
+relay/
+shared/
+tools/
+web/
+windows/
+windows-helper/
+altstore.json
+CHANGELOG.md
+CONTRIBUTING.md
+flake.lock
+flake.nix
+LICENSE
+PRIVACY.md
+README.md
+SECURITY.md
+SPONSOR.md
+THIRD_PARTY_NOTICES
+TRANSLATIONS.md
+```
+<!-- readme-monitor:end:project-structure -->
+
+## Recent changes
+
+<!-- readme-monitor:start:recent-changes hash=bc7fa50960f2 -->
+No releases have been published yet. See the [commit history](https://github.com/poplislive/TwinDesk/commits/main) for changes.
+<!-- readme-monitor:end:recent-changes -->
+
 ## License
 
 TwinDesk is free software, licensed under the [GNU General Public License v3.0](LICENSE).
